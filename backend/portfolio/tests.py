@@ -158,7 +158,7 @@ class RankingTests(TestCase):
         )
         self.second = user_model.objects.create_user(
             username="second",
-            password="test-password", password="test-password",  # pragma: allowlist secret
+            password="test-password",  # pragma: allowlist secret
         )
         self.at = datetime(
             2026, 12, 7, 12, 0, tzinfo=ZoneInfo("America/Sao_Paulo")
